@@ -11,4 +11,9 @@
     <PackageVersion Include="Moq" Version="4.21.0" />
     <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
   </ItemGroup>
+
+  <!-- Transitive dependencies -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'">
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
+  </ItemGroup>
 </Project>
